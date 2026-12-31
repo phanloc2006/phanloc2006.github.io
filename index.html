@@ -40,14 +40,10 @@
   "handle": "@phanloc2006",
   "badge": "",
   "location": "",
-  "bio": "Xin chào, mình là Lộc. Đây là góc nhỏ trên web nơi mình lưu giữ thông tin cá nhân, các trang mạng xã hội và những điều mình yêu thích.",
+  "bio": "",
   "avatar": "https://avatars.githubusercontent.com/u/78734426?v=4",
   "siteLabel": "phanloc2006.github.io",
-  "tags": [
-    "Công nghệ",
-    "Gaming",
-    "Blog"
-  ],
+  "tags": [],
   "links": [
     {
       "id": "facebook",
@@ -121,7 +117,7 @@
       "subtitle": "Những tựa game mình thích chơi",
       "url": "list-game.html",
       "tag": "Game",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "blogs",
@@ -129,7 +125,7 @@
       "subtitle": "Trang web & tác giả truyền cảm hứng",
       "url": "xman.html",
       "tag": "Blog",
-      "enabled": true
+      "enabled": false
     }
   ],
   "footerNote": "Phan Văn Lộc"
@@ -1695,7 +1691,10 @@
         document.title = name + ' — Bio & Liên kết cá nhân';
         document.getElementById('site-domain-text').textContent = (state.siteLabel || window.location.hostname || 'phanloc2006.github.io').trim();
         document.getElementById('profile-name').textContent = name;
-        document.getElementById('profile-bio').textContent = (state.bio || '').trim();
+        var bioEl = document.getElementById('profile-bio');
+        var bioText = (state.bio || '').trim();
+        bioEl.textContent = bioText;
+        bioEl.hidden = !bioText;
         document.getElementById('footer-copy').textContent = '© ' + new Date().getFullYear() + ' ' + ((state.footerNote || name).trim());
 
         // Avatar
