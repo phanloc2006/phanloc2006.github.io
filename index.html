@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phan Văn Lộc — Bio & Liên kết cá nhân</title>
-  <meta name="description" content="Trang bio cá nhân của Phan Văn Lộc — tổng hợp thông tin, mạng xã hội và những trang web yêu thích." />
+  <title>Phan Văn Lộc — Bio &amp; Liên kết cá nhân</title>
+  <meta name="description" content="Trang bio cá nhân của Phan Văn Lộc — tổng hợp thông tin và mạng xã hội." />
   <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Phan Văn Lộc — Bio & Liên kết" />
-  <meta property="og:description" content="Góc nhỏ trên web nơi mình lưu giữ thông tin cá nhân, các trang mạng xã hội và những điều yêu thích." />
+  <meta property="og:title" content="Phan Văn Lộc — Bio &amp; Liên kết" />
+  <meta property="og:description" content="Trang tổng hợp mạng xã hội và liên kết cá nhân của Phan Văn Lộc." />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/78734426?v=4" />
   <meta property="og:url" content="https://phanloc2006.github.io/" />
 
@@ -25,13 +25,9 @@
 
   <!--
     ==================================================================
-    CẤU HÌNH THÔNG TIN CÁ NHÂN (DỄ DÀNG CHỈNH SỬA / DÁN LINK)
-    Bạn có thể:
-    1) Sửa trực tiếp phần JSON bên dưới rồi commit lên GitHub, HOẶC
-    2) Mở trang web -> bấm "Chỉnh sửa Bio" ở cuối trang -> dán link
-       -> bấm "Tải index.html" rồi thay file trên GitHub.
-    * Lưu ý: Các link để "url": "" hoặc "enabled": false sẽ tự ẩn
-      khỏi trang công khai.
+    CẤU HÌNH THÔNG TIN CÁ NHÂN
+    Chỉ cần chỉnh phần JSON bên dưới rồi commit lên GitHub.
+    Các link để "url": "" hoặc "enabled": false sẽ tự ẩn khỏi trang.
     ==================================================================
   -->
   <script id="profile-config" type="application/json">
@@ -157,11 +153,8 @@
       --ink-secondary: #57524a;
       --ink-muted: #766f65;
       --accent: #0f766e;
-      --accent-hover: #0d625c;
       --accent-soft: #e6f4f2;
       --accent-border: #b8e0da;
-      --danger: #b42318;
-      --danger-soft: #fef3f2;
       --shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.04);
       --shadow-md: 0 6px 24px -8px rgba(28, 25, 23, 0.08), 0 1px 3px rgba(28, 25, 23, 0.04);
       --radius-lg: 20px;
@@ -185,11 +178,8 @@
       --ink-secondary: #b9b3a9;
       --ink-muted: #8c867c;
       --accent: #2dd4bf;
-      --accent-hover: #5eead4;
       --accent-soft: rgba(45, 212, 191, 0.12);
       --accent-border: rgba(45, 212, 191, 0.28);
-      --danger: #f97066;
-      --danger-soft: rgba(249, 112, 102, 0.12);
       --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
       --shadow-md: 0 10px 30px -10px rgba(0, 0, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.35);
       --focus-ring: 0 0 0 3px rgba(45, 212, 191, 0.3);
@@ -223,7 +213,7 @@
       text-decoration: none;
     }
 
-    button, input, textarea, select {
+    button {
       font-family: inherit;
       color: inherit;
     }
@@ -253,18 +243,6 @@
       display: block;
     }
 
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
     /* Container */
     .page-shell {
       width: 100%;
@@ -291,7 +269,6 @@
       color: var(--ink-muted);
       padding: 0.35rem 0.65rem;
       border-radius: var(--radius-pill);
-      border: 1px solid transparent;
       min-width: 0;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -320,7 +297,7 @@
       gap: 0.4rem;
       height: 36px;
       min-width: 36px;
-      padding: 0 0.65rem;
+      padding: 0 0.75rem;
       border-radius: var(--radius-pill);
       border: 1px solid var(--border);
       background: var(--surface);
@@ -502,7 +479,7 @@
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 0.4rem;
+      gap: 0.45rem;
       margin-left: auto;
     }
 
@@ -632,7 +609,7 @@
       height: 20px;
     }
 
-    /* Restrained platform tints on hover only via data-platform */
+    /* Restrained platform tints */
     .link-card[data-platform="facebook"] .link-icon-badge { color: #1877f2; background: rgba(24, 119, 242, 0.1); }
     .link-card[data-platform="github"] .link-icon-badge { color: var(--ink); background: var(--surface-subtle); }
     .link-card[data-platform="instagram"] .link-icon-badge { color: #c13584; background: rgba(193, 53, 132, 0.1); }
@@ -696,7 +673,7 @@
       color: var(--accent);
     }
 
-    /* Featured / Archive list */
+    /* Featured list */
     .featured-list {
       list-style: none;
       margin: 0;
@@ -774,151 +751,16 @@
       color: var(--accent);
     }
 
-    /* Empty state */
-    .empty-state {
-      text-align: center;
-      padding: 1.75rem 1rem;
-      background: var(--surface);
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius-md);
-      color: var(--ink-muted);
-      font-size: 0.88rem;
-    }
-
-    .empty-state button {
-      margin-top: 0.75rem;
-    }
-
-    /* Draft notice banner */
-    .draft-banner {
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 0.7rem 1rem;
-      margin-bottom: 1.1rem;
-      border-radius: var(--radius-md);
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      font-size: 0.82rem;
-      color: var(--ink);
-    }
-
-    .draft-banner.visible {
-      display: flex;
-      flex-wrap: wrap;
-    }
-
-    .draft-banner strong {
-      color: var(--accent);
-    }
-
     /* Footer */
     .site-footer {
       margin-top: 2rem;
       padding-top: 1.1rem;
       border-top: 1px solid var(--border);
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-    }
-
-    .footer-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .text-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      padding: 0.35rem 0.65rem;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink-secondary);
-      font-size: 0.78rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
-    }
-
-    .text-btn:hover {
-      border-color: var(--accent-border);
-      color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .text-btn svg {
-      width: 14px;
-      height: 14px;
-    }
-
-    /* Buttons */
-    .btn {
-      display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.4rem;
-      height: 36px;
-      padding: 0 0.9rem;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      font-size: 0.83rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-      white-space: nowrap;
-    }
-
-    .btn:hover {
-      background: var(--surface-subtle);
-      border-color: var(--border-strong);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    [data-theme="dark"] .btn-primary {
-      color: #0b1615;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-    }
-
-    .btn-danger {
-      color: var(--danger);
-      border-color: transparent;
-      background: transparent;
-    }
-
-    .btn-danger:hover {
-      background: var(--danger-soft);
-      border-color: transparent;
-    }
-
-    .btn-sm {
-      height: 30px;
-      padding: 0 0.65rem;
-      font-size: 0.78rem;
-    }
-
-    .btn svg {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
     }
 
     /* Toast */
@@ -945,260 +787,6 @@
       transform: translate(-50%, 0);
     }
 
-    /* Editor Dialog */
-    dialog.editor-dialog {
-      position: fixed;
-      inset: 0;
-      margin: auto 0 auto auto;
-      width: min(520px, 100vw);
-      max-width: 100vw;
-      height: 100dvh;
-      max-height: 100dvh;
-      padding: 0;
-      border: none;
-      border-left: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      box-shadow: -12px 0 40px rgba(0, 0, 0, 0.16);
-      display: none;
-      flex-direction: column;
-    }
-
-    dialog.editor-dialog[open] {
-      display: flex;
-      animation: slideIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-
-    dialog.editor-dialog::backdrop {
-      background: rgba(17, 17, 16, 0.48);
-      backdrop-filter: blur(2px);
-    }
-
-    .editor-header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 0.75rem;
-      padding: 1.15rem 1.25rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .editor-header h2 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .editor-header p {
-      margin: 0.2rem 0 0;
-      font-size: 0.8rem;
-      color: var(--ink-muted);
-    }
-
-    .editor-tabs {
-      display: flex;
-      gap: 0.25rem;
-      padding: 0.65rem 1.25rem 0;
-      border-bottom: 1px solid var(--border);
-      overflow-x: auto;
-    }
-
-    .tab-btn {
-      padding: 0.5rem 0.75rem 0.65rem;
-      border: none;
-      border-bottom: 2px solid transparent;
-      background: transparent;
-      color: var(--ink-muted);
-      font-size: 0.83rem;
-      font-weight: 500;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .tab-btn:hover {
-      color: var(--ink);
-    }
-
-    .tab-btn[aria-selected="true"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-      font-weight: 600;
-    }
-
-    .editor-body {
-      flex: 1;
-      overflow-y: auto;
-      padding: 1.15rem 1.25rem 1.5rem;
-    }
-
-    .tab-panel[hidden] {
-      display: none;
-    }
-
-    .editor-note {
-      padding: 0.75rem 0.9rem;
-      margin-bottom: 1rem;
-      border-radius: var(--radius-sm);
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      font-size: 0.79rem;
-      color: var(--ink-secondary);
-      line-height: 1.5;
-    }
-
-    .field {
-      margin-bottom: 0.9rem;
-    }
-
-    .field label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--ink);
-      margin-bottom: 0.3rem;
-    }
-
-    .field .hint {
-      display: block;
-      font-size: 0.74rem;
-      color: var(--ink-muted);
-      margin-top: 0.22rem;
-    }
-
-    .field-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-    }
-
-    .input, .textarea, .select {
-      width: 100%;
-      padding: 0.52rem 0.7rem;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border);
-      background: var(--bg);
-      font-size: 0.85rem;
-      color: var(--ink);
-      transition: border-color 0.15s ease, background-color 0.15s ease;
-    }
-
-    .input:focus, .textarea:focus, .select:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: var(--focus-ring);
-      background: var(--surface);
-    }
-
-    .textarea {
-      min-height: 82px;
-      resize: vertical;
-      line-height: 1.5;
-    }
-
-    .edit-item-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-    }
-
-    .edit-item-card {
-      padding: 0.85rem;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-      background: var(--surface-subtle);
-    }
-
-    .edit-item-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      margin-bottom: 0.6rem;
-    }
-
-    .toggle-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .toggle-label input[type="checkbox"] {
-      accent-color: var(--accent);
-      width: 15px;
-      height: 15px;
-      cursor: pointer;
-    }
-
-    .edit-item-controls {
-      display: flex;
-      align-items: center;
-      gap: 0.25rem;
-    }
-
-    .mini-btn {
-      width: 28px;
-      height: 28px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink-secondary);
-      cursor: pointer;
-      font-size: 0.8rem;
-    }
-
-    .mini-btn:hover:not(:disabled) {
-      border-color: var(--border-strong);
-      color: var(--ink);
-    }
-
-    .mini-btn:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
-    }
-
-    .mini-btn.danger:hover:not(:disabled) {
-      background: var(--danger-soft);
-      border-color: transparent;
-      color: var(--danger);
-    }
-
-    .edit-item-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.5rem;
-    }
-
-    .edit-item-grid .full {
-      grid-column: 1 / -1;
-    }
-
-    .editor-footer {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      padding: 0.9rem 1.25rem;
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .editor-footer-right {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.45rem;
-    }
-
     @keyframes fadeUp {
       from {
         opacity: 0;
@@ -1207,17 +795,6 @@
       to {
         opacity: 1;
         transform: translateY(0);
-      }
-    }
-
-    @keyframes slideIn {
-      from {
-        transform: translateX(28px);
-        opacity: 0.85;
-      }
-      to {
-        transform: translateX(0);
-        opacity: 1;
       }
     }
 
@@ -1255,24 +832,12 @@
       .links-grid > li.span-2 {
         grid-column: auto;
       }
-
-      .quick-social-row {
-        margin-left: 0;
-      }
-
-      .field-row,
-      .edit-item-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .edit-item-grid .full {
-        grid-column: auto;
-      }
     }
 
     @media (max-width: 380px) {
       .hero-top {
         flex-direction: column;
+        align-items: flex-start;
       }
 
       .copy-label {
@@ -1307,7 +872,7 @@
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
@@ -1315,12 +880,6 @@
     </header>
 
     <main>
-      <!-- Draft Banner (only shown when localStorage overrides exist) -->
-      <div class="draft-banner" id="draft-banner" role="status">
-        <span>Đang xem <strong>bản nháp trên trình duyệt này</strong>. Tải file HTML để cập nhật lên GitHub.</span>
-        <button type="button" class="btn btn-sm btn-primary" id="btn-banner-export">Tải index.html</button>
-      </div>
-
       <!-- Profile Hero Card -->
       <section class="hero-card" aria-label="Giới thiệu bản thân">
         <div class="hero-top">
@@ -1333,7 +892,7 @@
             <div class="meta-row" id="meta-row"></div>
           </div>
         </div>
-        <p class="hero-bio" id="profile-bio"></p>
+        <p class="hero-bio" id="profile-bio" hidden></p>
         <div class="hero-bottom" id="hero-bottom">
           <ul class="tag-list" id="tag-list" aria-label="Sở thích"></ul>
           <div class="quick-social-row" id="quick-social-row" aria-label="Lối tắt mạng xã hội"></div>
@@ -1349,8 +908,8 @@
         <div id="links-container"></div>
       </section>
 
-      <!-- Featured / Archive Links -->
-      <section class="section section-featured" id="section-featured" aria-labelledby="heading-featured">
+      <!-- Featured / Archive Links (hidden automatically if none enabled) -->
+      <section class="section section-featured" id="section-featured" aria-labelledby="heading-featured" hidden>
         <div class="section-header">
           <h2 class="section-title" id="heading-featured">Góc lưu trữ &amp; Liên kết nổi bật</h2>
           <span class="section-count" id="featured-count"></span>
@@ -1362,125 +921,8 @@
     <!-- Footer -->
     <footer class="site-footer">
       <span id="footer-copy">© 2026 Phan Văn Lộc</span>
-      <div class="footer-actions">
-        <button type="button" class="text-btn" id="btn-open-editor">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 20h9"></path>
-            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
-          </svg>
-          <span>Chỉnh sửa Bio</span>
-        </button>
-      </div>
     </footer>
   </div>
-
-  <!-- Built-in Bio Editor Drawer -->
-  <dialog class="editor-dialog" id="editor-dialog" aria-labelledby="editor-title">
-    <div class="editor-header">
-      <div>
-        <h2 id="editor-title">Chỉnh sửa Bio &amp; dán link</h2>
-        <p>Thay đổi hiển thị trực tiếp. Tải file HTML để cập nhật công khai lên GitHub.</p>
-      </div>
-      <button type="button" class="icon-btn square" id="btn-close-editor" aria-label="Đóng trình chỉnh sửa">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
-    </div>
-
-    <div class="editor-tabs" role="tablist" aria-label="Nhóm thông tin chỉnh sửa">
-      <button type="button" class="tab-btn" role="tab" id="tab-info" aria-selected="true" aria-controls="panel-info">Thông tin</button>
-      <button type="button" class="tab-btn" role="tab" id="tab-links" aria-selected="false" aria-controls="panel-links">Mạng xã hội</button>
-      <button type="button" class="tab-btn" role="tab" id="tab-featured" aria-selected="false" aria-controls="panel-featured">Liên kết nổi bật</button>
-    </div>
-
-    <div class="editor-body">
-      <!-- Tab 1: Profile Info -->
-      <div class="tab-panel" id="panel-info" role="tabpanel" aria-labelledby="tab-info">
-        <div class="editor-note">
-          Mẹo: Bản chỉnh sửa được lưu tạm trong trình duyệt này để bạn xem thử. Khi ưng ý, bấm <strong>Tải index.html</strong> ở góc dưới rồi thay file <code>index.html</code> trên GitHub để mọi người đều thấy.
-        </div>
-
-        <div class="field-row">
-          <div class="field">
-            <label for="ed-name">Tên hiển thị</label>
-            <input id="ed-name" class="input" type="text" maxlength="80" placeholder="Phan Văn Lộc" />
-          </div>
-          <div class="field">
-            <label for="ed-handle">Handle / Nickname</label>
-            <input id="ed-handle" class="input" type="text" maxlength="50" placeholder="@phanloc2006" />
-          </div>
-        </div>
-
-        <div class="field-row">
-          <div class="field">
-            <label for="ed-badge">Trạng thái ngắn (tùy chọn)</label>
-            <input id="ed-badge" class="input" type="text" maxlength="40" placeholder="VD: Sinh viên IT, Sẵn sàng kết nối" />
-          </div>
-          <div class="field">
-            <label for="ed-location">Nơi ở (tùy chọn)</label>
-            <input id="ed-location" class="input" type="text" maxlength="60" placeholder="VD: TP. Hồ Chí Minh" />
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="ed-bio">Giới thiệu ngắn</label>
-          <textarea id="ed-bio" class="textarea" maxlength="400" placeholder="Viết vài dòng về bản thân bạn..."></textarea>
-        </div>
-
-        <div class="field">
-          <label for="ed-avatar">Link ảnh đại diện (Avatar URL)</label>
-          <input id="ed-avatar" class="input" type="url" placeholder="https://..." />
-          <span class="hint">Để trống sẽ tự hiển thị chữ cái đầu của tên.</span>
-        </div>
-
-        <div class="field">
-          <label for="ed-tags">Sở thích / Từ khóa</label>
-          <input id="ed-tags" class="input" type="text" placeholder="Công nghệ, Gaming, Blog" />
-          <span class="hint">Ngăn cách bằng dấu phẩy.</span>
-        </div>
-      </div>
-
-      <!-- Tab 2: Social Links -->
-      <div class="tab-panel" id="panel-links" role="tabpanel" aria-labelledby="tab-links" hidden>
-        <div class="editor-note">
-          Chỉ cần dán URL (như link Facebook, Instagram, TikTok, Discord, Email...) và bật ô <strong>Hiện</strong>. Biểu tượng nền tảng sẽ tự nhận diện theo đường dẫn.
-        </div>
-        <div class="edit-item-list" id="ed-links-list"></div>
-        <button type="button" class="btn" id="btn-add-link" style="width: 100%;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="12" y1="5" x2="12" y2="19"></line>
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-          </svg>
-          <span>Thêm liên kết mạng xã hội</span>
-        </button>
-      </div>
-
-      <!-- Tab 3: Featured Links -->
-      <div class="tab-panel" id="panel-featured" role="tabpanel" aria-labelledby="tab-featured" hidden>
-        <div class="editor-note">
-          Dùng cho các trang phụ (<code>list-game.html</code>, <code>xman.html</code>), dự án, playlist hoặc bài viết nổi bật của bạn.
-        </div>
-        <div class="edit-item-list" id="ed-featured-list"></div>
-        <button type="button" class="btn" id="btn-add-featured" style="width: 100%;">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="12" y1="5" x2="12" y2="19"></line>
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-          </svg>
-          <span>Thêm mục nổi bật</span>
-        </button>
-      </div>
-    </div>
-
-    <div class="editor-footer">
-      <button type="button" class="btn btn-danger btn-sm" id="btn-reset-default">Khôi phục mặc định</button>
-      <div class="editor-footer-right">
-        <button type="button" class="btn btn-sm" id="btn-copy-json">Sao chép JSON</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btn-download-html">Tải index.html</button>
-      </div>
-    </div>
-  </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1488,25 +930,7 @@
     (function () {
       'use strict';
 
-      var DRAFT_KEY = 'bio_profile_draft_v1';
       var THEME_KEY = 'bio_theme';
-
-      var PLATFORM_OPTIONS = [
-        { value: 'auto', label: 'Tự nhận diện theo link' },
-        { value: 'facebook', label: 'Facebook' },
-        { value: 'github', label: 'GitHub' },
-        { value: 'instagram', label: 'Instagram' },
-        { value: 'tiktok', label: 'TikTok' },
-        { value: 'youtube', label: 'YouTube' },
-        { value: 'discord', label: 'Discord' },
-        { value: 'zalo', label: 'Zalo' },
-        { value: 'telegram', label: 'Telegram' },
-        { value: 'linkedin', label: 'LinkedIn' },
-        { value: 'x', label: 'X / Twitter' },
-        { value: 'spotify', label: 'Spotify' },
-        { value: 'email', label: 'Email' },
-        { value: 'website', label: 'Website khác' }
-      ];
 
       var SVG_ICONS = {
         facebook: '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="currentColor" stroke="none"/>',
@@ -1524,79 +948,18 @@
         website: '<circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="currentColor" stroke-width="2"/>'
       };
 
-      // Capture clean initial HTML baseline before any DOM mutation (used for exporting index.html)
-      var configEl = document.getElementById('profile-config');
-      var DEFAULT_PROFILE = JSON.parse(configEl.textContent);
-      var rawBaseHtml = null;
+      // Clean up any old draft key saved by earlier editor version
+      try {
+        localStorage.removeItem('bio_profile_draft_v1');
+      } catch (_) {}
 
-      if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
-        fetch(window.location.href.split('#')[0].split('?')[0], { cache: 'no-store' })
-          .then(function (r) { return r.ok ? r.text() : null; })
-          .then(function (txt) {
-            if (txt && txt.indexOf('id="profile-config"') !== -1) {
-              rawBaseHtml = txt;
-            }
-          })
-          .catch(function () {});
-      }
+      var profile = JSON.parse(document.getElementById('profile-config').textContent);
 
-      function clone(obj) {
-        return JSON.parse(JSON.stringify(obj));
-      }
-
-      function loadDraft() {
-        try {
-          var raw = localStorage.getItem(DRAFT_KEY);
-          if (!raw) return null;
-          var parsed = JSON.parse(raw);
-          if (parsed && typeof parsed === 'object') return parsed;
-        } catch (_) {}
-        return null;
-      }
-
-      var hasDraft = false;
-      var state = (function () {
-        var draft = loadDraft();
-        if (draft) {
-          hasDraft = true;
-          return draft;
-        }
-        return clone(DEFAULT_PROFILE);
-      })();
-
-      function saveDraft() {
-        try {
-          localStorage.setItem(DRAFT_KEY, JSON.stringify(state));
-          hasDraft = true;
-          updateDraftBanner();
-        } catch (_) {}
-      }
-
-      function clearDraft() {
-        try {
-          localStorage.removeItem(DRAFT_KEY);
-        } catch (_) {}
-        hasDraft = false;
-        state = clone(DEFAULT_PROFILE);
-        updateDraftBanner();
-        renderAll();
-      }
-
-      function updateDraftBanner() {
-        var banner = document.getElementById('draft-banner');
-        banner.classList.toggle('visible', hasDraft);
-      }
-
-      // Security: allow only http, https, mailto, tel, or safe relative paths
       function sanitizeUrl(raw) {
         if (typeof raw !== 'string') return '';
         var trimmed = raw.trim();
         if (!trimmed) return '';
-        // Email shortcut
-        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
-          return 'mailto:' + trimmed;
-        }
-        // Relative path without scheme
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) return 'mailto:' + trimmed;
         if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(trimmed)) {
           if (trimmed.indexOf('//') === 0) return 'https:' + trimmed;
           return trimmed;
@@ -1685,23 +1048,23 @@
         return url.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
       }
 
-      // Render Bio Page
-      function renderAll() {
-        var name = (state.name || '').trim() || 'Trang cá nhân';
+      function render() {
+        var name = (profile.name || '').trim() || 'Trang cá nhân';
         document.title = name + ' — Bio & Liên kết cá nhân';
-        document.getElementById('site-domain-text').textContent = (state.siteLabel || window.location.hostname || 'phanloc2006.github.io').trim();
+        document.getElementById('site-domain-text').textContent = (profile.siteLabel || window.location.hostname || 'phanloc2006.github.io').trim();
         document.getElementById('profile-name').textContent = name;
+        document.getElementById('footer-copy').textContent = '© ' + new Date().getFullYear() + ' ' + ((profile.footerNote || name).trim());
+
         var bioEl = document.getElementById('profile-bio');
-        var bioText = (state.bio || '').trim();
+        var bioText = (profile.bio || '').trim();
         bioEl.textContent = bioText;
         bioEl.hidden = !bioText;
-        document.getElementById('footer-copy').textContent = '© ' + new Date().getFullYear() + ' ' + ((state.footerNote || name).trim());
 
         // Avatar
         var avatarImg = document.getElementById('profile-avatar');
         var fallback = document.getElementById('avatar-fallback');
         fallback.textContent = getInitials(name);
-        var safeAvatar = sanitizeUrl(state.avatar || '');
+        var safeAvatar = sanitizeUrl(profile.avatar || '');
         if (safeAvatar && /^https?:\/\//i.test(safeAvatar)) {
           avatarImg.alt = 'Ảnh đại diện ' + name;
           avatarImg.hidden = false;
@@ -1710,30 +1073,28 @@
             avatarImg.hidden = true;
             fallback.hidden = false;
           };
-          if (avatarImg.getAttribute('src') !== safeAvatar) {
-            avatarImg.setAttribute('src', safeAvatar);
-          }
+          avatarImg.setAttribute('src', safeAvatar);
         } else {
           avatarImg.hidden = true;
           fallback.hidden = false;
         }
 
-        // Meta row (handle, status badge, location)
+        // Meta row
         var metaRow = document.getElementById('meta-row');
         metaRow.textContent = '';
-        if (state.handle && state.handle.trim()) {
+        if (profile.handle && profile.handle.trim()) {
           var hChip = document.createElement('span');
           hChip.className = 'handle-chip';
-          hChip.textContent = state.handle.trim();
+          hChip.textContent = profile.handle.trim();
           metaRow.appendChild(hChip);
         }
-        if (state.badge && state.badge.trim()) {
+        if (profile.badge && profile.badge.trim()) {
           var bChip = document.createElement('span');
           bChip.className = 'status-chip';
-          bChip.textContent = state.badge.trim();
+          bChip.textContent = profile.badge.trim();
           metaRow.appendChild(bChip);
         }
-        if (state.location && state.location.trim()) {
+        if (profile.location && profile.location.trim()) {
           var lChip = document.createElement('span');
           lChip.className = 'location-chip';
           var pin = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -1745,16 +1106,15 @@
           pin.innerHTML = '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle>';
           lChip.appendChild(pin);
           var lText = document.createElement('span');
-          lText.textContent = state.location.trim();
+          lText.textContent = profile.location.trim();
           lChip.appendChild(lText);
           metaRow.appendChild(lChip);
         }
 
         // Active links
-        var activeLinks = (Array.isArray(state.links) ? state.links : [])
+        var activeLinks = (Array.isArray(profile.links) ? profile.links : [])
           .map(function (item) {
             return {
-              id: item.id || '',
               platform: item.platform || 'auto',
               label: (item.label || '').trim(),
               subtitle: (item.subtitle || '').trim(),
@@ -1767,7 +1127,7 @@
           });
 
         // Tags & quick icon row
-        var tags = (Array.isArray(state.tags) ? state.tags : [])
+        var tags = (Array.isArray(profile.tags) ? profile.tags : [])
           .map(function (t) { return String(t).trim(); })
           .filter(Boolean);
 
@@ -1803,71 +1163,51 @@
         var linksCount = document.getElementById('links-count');
         var linksContainer = document.getElementById('links-container');
         linksContainer.textContent = '';
+        linksCount.textContent = activeLinks.length + ' liên kết';
 
-        if (activeLinks.length === 0) {
-          linksCount.textContent = '0';
-          var empty = document.createElement('div');
-          empty.className = 'empty-state';
-          empty.setAttribute('role', 'status');
-          var msg = document.createElement('p');
-          msg.style.margin = '0';
-          msg.textContent = 'Chưa có liên kết mạng xã hội nào được bật.';
-          empty.appendChild(msg);
-          var addBtn = document.createElement('button');
-          addBtn.type = 'button';
-          addBtn.className = 'btn btn-primary btn-sm';
-          addBtn.textContent = 'Thêm liên kết đầu tiên';
-          addBtn.addEventListener('click', function () {
-            openEditor('links');
-          });
-          empty.appendChild(addBtn);
-          linksContainer.appendChild(empty);
-        } else {
-          linksCount.textContent = activeLinks.length + ' liên kết';
-          var ul = document.createElement('ul');
-          ul.className = 'links-grid';
-          activeLinks.forEach(function (item, idx) {
-            var platform = detectPlatform(item.url, item.platform);
-            var li = document.createElement('li');
-            if (activeLinks.length === 1 || (activeLinks.length >= 3 && activeLinks.length % 2 === 1 && idx === activeLinks.length - 1)) {
-              li.className = 'span-2';
-            }
+        var ul = document.createElement('ul');
+        ul.className = 'links-grid';
+        activeLinks.forEach(function (item, idx) {
+          var platform = detectPlatform(item.url, item.platform);
+          var li = document.createElement('li');
+          if (activeLinks.length === 1 || (activeLinks.length >= 3 && activeLinks.length % 2 === 1 && idx === activeLinks.length - 1)) {
+            li.className = 'span-2';
+          }
 
-            var a = document.createElement('a');
-            a.className = 'link-card';
-            a.href = item.url;
-            a.setAttribute('data-platform', platform);
-            if (isExternalUrl(item.url)) {
-              a.target = '_blank';
-              a.rel = 'noopener noreferrer';
-            }
+          var a = document.createElement('a');
+          a.className = 'link-card';
+          a.href = item.url;
+          a.setAttribute('data-platform', platform);
+          if (isExternalUrl(item.url)) {
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+          }
 
-            var badge = document.createElement('span');
-            badge.className = 'link-icon-badge';
-            badge.appendChild(createSvgIcon(platform));
+          var badge = document.createElement('span');
+          badge.className = 'link-icon-badge';
+          badge.appendChild(createSvgIcon(platform));
 
-            var body = document.createElement('span');
-            body.className = 'link-body';
-            var title = document.createElement('span');
-            title.className = 'link-title';
-            title.textContent = item.label;
-            var sub = document.createElement('span');
-            sub.className = 'link-subtitle';
-            sub.textContent = formatSubtitle(item);
-            body.appendChild(title);
-            body.appendChild(sub);
+          var body = document.createElement('span');
+          body.className = 'link-body';
+          var title = document.createElement('span');
+          title.className = 'link-title';
+          title.textContent = item.label;
+          var sub = document.createElement('span');
+          sub.className = 'link-subtitle';
+          sub.textContent = formatSubtitle(item);
+          body.appendChild(title);
+          body.appendChild(sub);
 
-            a.appendChild(badge);
-            a.appendChild(body);
-            a.appendChild(createArrowUpRight());
-            li.appendChild(a);
-            ul.appendChild(li);
-          });
-          linksContainer.appendChild(ul);
-        }
+          a.appendChild(badge);
+          a.appendChild(body);
+          a.appendChild(createArrowUpRight());
+          li.appendChild(a);
+          ul.appendChild(li);
+        });
+        linksContainer.appendChild(ul);
 
-        // Featured / Archive links
-        var activeFeatured = (Array.isArray(state.featured) ? state.featured : [])
+        // Featured links (auto-hidden when empty)
+        var activeFeatured = (Array.isArray(profile.featured) ? profile.featured : [])
           .map(function (item) {
             return {
               label: (item.label || '').trim(),
@@ -1941,7 +1281,7 @@
         clearTimeout(toastTimer);
         toastTimer = setTimeout(function () {
           toast.classList.remove('show');
-        }, 2600);
+        }, 2400);
       }
 
       // Theme toggle
@@ -1970,25 +1310,21 @@
         syncThemeButton();
       });
 
-      // Copy current page link
+      // Copy link button
       document.getElementById('btn-copy-page').addEventListener('click', function () {
         var shareUrl = window.location.protocol === 'file:'
           ? 'https://phanloc2006.github.io/'
           : window.location.href.split('?')[0].split('#')[0];
-        copyText(shareUrl, 'Đã sao chép đường dẫn bio!');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl)
+            .then(function () { showToast('Đã sao chép đường dẫn bio!'); })
+            .catch(function () { fallbackCopy(shareUrl); });
+        } else {
+          fallbackCopy(shareUrl);
+        }
       });
 
-      function copyText(text, okMsg) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text)
-            .then(function () { showToast(okMsg); })
-            .catch(function () { fallbackCopy(text, okMsg); });
-        } else {
-          fallbackCopy(text, okMsg);
-        }
-      }
-
-      function fallbackCopy(text, okMsg) {
+      function fallbackCopy(text) {
         var ta = document.createElement('textarea');
         ta.value = text;
         ta.style.position = 'fixed';
@@ -1997,470 +1333,15 @@
         ta.select();
         try {
           document.execCommand('copy');
-          showToast(okMsg);
+          showToast('Đã sao chép đường dẫn bio!');
         } catch (_) {
           showToast('Không thể sao chép tự động');
         }
         document.body.removeChild(ta);
       }
 
-      // Export clean standalone index.html with updated profile-config JSON
-      function buildExportHtml() {
-        var jsonStr = JSON.stringify(state, null, 2).replace(/<\//g, '<\\/');
-        var regex = /(<script\s+id="profile-config"\s+type="application\/json">)[\s\S]*?(<\/script>)/;
-
-        var source = rawBaseHtml;
-        if (!source) {
-          // Safe fallback on file:// protocol: serialize document, clean runtime dialog/draft state
-          var cloneDoc = document.documentElement.cloneNode(true);
-          var dlg = cloneDoc.querySelector('#editor-dialog');
-          if (dlg) dlg.removeAttribute('open');
-          var banner = cloneDoc.querySelector('#draft-banner');
-          if (banner) banner.classList.remove('visible');
-          var toast = cloneDoc.querySelector('#toast');
-          if (toast) {
-            toast.classList.remove('show');
-            toast.textContent = '';
-          }
-          cloneDoc.removeAttribute('data-theme');
-          source = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
-        }
-
-        return source.replace(regex, function (_, openTag, closeTag) {
-          return openTag + '\n' + jsonStr + '\n  ' + closeTag;
-        });
-      }
-
-      function downloadUpdatedHtml() {
-        var html = buildExportHtml();
-        var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
-        var url = URL.createObjectURL(blob);
-        var a = document.createElement('a');
-        a.href = url;
-        a.download = 'index.html';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-        showToast('Đã tải file index.html — upload lên GitHub để xuất bản!');
-      }
-
-      // Editor Dialog logic
-      var dialog = document.getElementById('editor-dialog');
-      var tabBtns = Array.prototype.slice.call(dialog.querySelectorAll('[role="tab"]'));
-      var tabPanels = Array.prototype.slice.call(dialog.querySelectorAll('[role="tabpanel"]'));
-
-      function switchTab(tabKey) {
-        tabBtns.forEach(function (btn) {
-          var isSelected = btn.id === 'tab-' + tabKey;
-          btn.setAttribute('aria-selected', String(isSelected));
-          btn.tabIndex = isSelected ? 0 : -1;
-        });
-        tabPanels.forEach(function (panel) {
-          panel.hidden = panel.id !== 'panel-' + tabKey;
-        });
-      }
-
-      tabBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          switchTab(btn.id.replace('tab-', ''));
-        });
-      });
-
-      function populateInfoFields() {
-        document.getElementById('ed-name').value = state.name || '';
-        document.getElementById('ed-handle').value = state.handle || '';
-        document.getElementById('ed-badge').value = state.badge || '';
-        document.getElementById('ed-location').value = state.location || '';
-        document.getElementById('ed-bio').value = state.bio || '';
-        document.getElementById('ed-avatar').value = state.avatar || '';
-        document.getElementById('ed-tags').value = Array.isArray(state.tags) ? state.tags.join(', ') : '';
-      }
-
-      function bindInfoField(id, key, transform) {
-        var el = document.getElementById(id);
-        el.addEventListener('input', function () {
-          state[key] = transform ? transform(el.value) : el.value;
-          saveDraft();
-          renderAll();
-        });
-      }
-
-      bindInfoField('ed-name', 'name');
-      bindInfoField('ed-handle', 'handle');
-      bindInfoField('ed-badge', 'badge');
-      bindInfoField('ed-location', 'location');
-      bindInfoField('ed-bio', 'bio');
-      bindInfoField('ed-avatar', 'avatar');
-      bindInfoField('ed-tags', 'tags', function (val) {
-        return val.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
-      });
-
-      function renderLinksEditor() {
-        var list = document.getElementById('ed-links-list');
-        list.textContent = '';
-        if (!Array.isArray(state.links)) state.links = [];
-
-        state.links.forEach(function (item, idx) {
-          var card = document.createElement('div');
-          card.className = 'edit-item-card';
-
-          var head = document.createElement('div');
-          head.className = 'edit-item-head';
-
-          var toggleLabel = document.createElement('label');
-          toggleLabel.className = 'toggle-label';
-          var cb = document.createElement('input');
-          cb.type = 'checkbox';
-          cb.checked = item.enabled !== false;
-          cb.addEventListener('change', function () {
-            item.enabled = cb.checked;
-            saveDraft();
-            renderAll();
-          });
-          var lblSpan = document.createElement('span');
-          lblSpan.textContent = 'Hiện: ' + (item.label || 'Liên kết mới');
-          toggleLabel.appendChild(cb);
-          toggleLabel.appendChild(lblSpan);
-
-          var ctrls = document.createElement('div');
-          ctrls.className = 'edit-item-controls';
-
-          var upBtn = document.createElement('button');
-          upBtn.type = 'button';
-          upBtn.className = 'mini-btn';
-          upBtn.textContent = '↑';
-          upBtn.title = 'Lên';
-          upBtn.disabled = idx === 0;
-          upBtn.addEventListener('click', function () {
-            var tmp = state.links[idx - 1];
-            state.links[idx - 1] = state.links[idx];
-            state.links[idx] = tmp;
-            saveDraft();
-            renderLinksEditor();
-            renderAll();
-          });
-
-          var downBtn = document.createElement('button');
-          downBtn.type = 'button';
-          downBtn.className = 'mini-btn';
-          downBtn.textContent = '↓';
-          downBtn.title = 'Xuống';
-          downBtn.disabled = idx === state.links.length - 1;
-          downBtn.addEventListener('click', function () {
-            var tmp = state.links[idx + 1];
-            state.links[idx + 1] = state.links[idx];
-            state.links[idx] = tmp;
-            saveDraft();
-            renderLinksEditor();
-            renderAll();
-          });
-
-          var delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'mini-btn danger';
-          delBtn.textContent = '×';
-          delBtn.title = 'Xóa';
-          delBtn.setAttribute('aria-label', 'Xóa ' + (item.label || 'liên kết'));
-          delBtn.addEventListener('click', function () {
-            state.links.splice(idx, 1);
-            saveDraft();
-            renderLinksEditor();
-            renderAll();
-          });
-
-          ctrls.appendChild(upBtn);
-          ctrls.appendChild(downBtn);
-          ctrls.appendChild(delBtn);
-          head.appendChild(toggleLabel);
-          head.appendChild(ctrls);
-
-          var grid = document.createElement('div');
-          grid.className = 'edit-item-grid';
-
-          var nameInput = document.createElement('input');
-          nameInput.className = 'input';
-          nameInput.type = 'text';
-          nameInput.placeholder = 'Tên hiển thị (VD: Facebook)';
-          nameInput.value = item.label || '';
-          nameInput.addEventListener('input', function () {
-            item.label = nameInput.value;
-            lblSpan.textContent = 'Hiện: ' + (item.label || 'Liên kết mới');
-            saveDraft();
-            renderAll();
-          });
-
-          var subInput = document.createElement('input');
-          subInput.className = 'input';
-          subInput.type = 'text';
-          subInput.placeholder = 'Mô tả / @username';
-          subInput.value = item.subtitle || '';
-          subInput.addEventListener('input', function () {
-            item.subtitle = subInput.value;
-            saveDraft();
-            renderAll();
-          });
-
-          var urlInput = document.createElement('input');
-          urlInput.className = 'input full';
-          urlInput.type = 'text';
-          urlInput.placeholder = 'Dán link tại đây (https://... hoặc email)';
-          urlInput.value = item.url || '';
-          urlInput.addEventListener('input', function () {
-            item.url = urlInput.value;
-            if (urlInput.value.trim() && !item.enabled) {
-              item.enabled = true;
-              cb.checked = true;
-            }
-            saveDraft();
-            renderAll();
-          });
-
-          var platSelect = document.createElement('select');
-          platSelect.className = 'select full';
-          PLATFORM_OPTIONS.forEach(function (opt) {
-            var o = document.createElement('option');
-            o.value = opt.value;
-            o.textContent = 'Biểu tượng: ' + opt.label;
-            platSelect.appendChild(o);
-          });
-          platSelect.value = item.platform || 'auto';
-          platSelect.addEventListener('change', function () {
-            item.platform = platSelect.value;
-            saveDraft();
-            renderAll();
-          });
-
-          grid.appendChild(nameInput);
-          grid.appendChild(subInput);
-          grid.appendChild(urlInput);
-          grid.appendChild(platSelect);
-
-          card.appendChild(head);
-          card.appendChild(grid);
-          list.appendChild(card);
-        });
-      }
-
-      function renderFeaturedEditor() {
-        var list = document.getElementById('ed-featured-list');
-        list.textContent = '';
-        if (!Array.isArray(state.featured)) state.featured = [];
-
-        state.featured.forEach(function (item, idx) {
-          var card = document.createElement('div');
-          card.className = 'edit-item-card';
-
-          var head = document.createElement('div');
-          head.className = 'edit-item-head';
-
-          var toggleLabel = document.createElement('label');
-          toggleLabel.className = 'toggle-label';
-          var cb = document.createElement('input');
-          cb.type = 'checkbox';
-          cb.checked = item.enabled !== false;
-          cb.addEventListener('change', function () {
-            item.enabled = cb.checked;
-            saveDraft();
-            renderAll();
-          });
-          var lblSpan = document.createElement('span');
-          lblSpan.textContent = 'Hiện: ' + (item.label || 'Mục mới');
-          toggleLabel.appendChild(cb);
-          toggleLabel.appendChild(lblSpan);
-
-          var ctrls = document.createElement('div');
-          ctrls.className = 'edit-item-controls';
-
-          var upBtn = document.createElement('button');
-          upBtn.type = 'button';
-          upBtn.className = 'mini-btn';
-          upBtn.textContent = '↑';
-          upBtn.title = 'Lên';
-          upBtn.disabled = idx === 0;
-          upBtn.addEventListener('click', function () {
-            var tmp = state.featured[idx - 1];
-            state.featured[idx - 1] = state.featured[idx];
-            state.featured[idx] = tmp;
-            saveDraft();
-            renderFeaturedEditor();
-            renderAll();
-          });
-
-          var downBtn = document.createElement('button');
-          downBtn.type = 'button';
-          downBtn.className = 'mini-btn';
-          downBtn.textContent = '↓';
-          downBtn.title = 'Xuống';
-          downBtn.disabled = idx === state.featured.length - 1;
-          downBtn.addEventListener('click', function () {
-            var tmp = state.featured[idx + 1];
-            state.featured[idx + 1] = state.featured[idx];
-            state.featured[idx] = tmp;
-            saveDraft();
-            renderFeaturedEditor();
-            renderAll();
-          });
-
-          var delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'mini-btn danger';
-          delBtn.textContent = '×';
-          delBtn.title = 'Xóa';
-          delBtn.setAttribute('aria-label', 'Xóa ' + (item.label || 'mục'));
-          delBtn.addEventListener('click', function () {
-            state.featured.splice(idx, 1);
-            saveDraft();
-            renderFeaturedEditor();
-            renderAll();
-          });
-
-          ctrls.appendChild(upBtn);
-          ctrls.appendChild(downBtn);
-          ctrls.appendChild(delBtn);
-          head.appendChild(toggleLabel);
-          head.appendChild(ctrls);
-
-          var grid = document.createElement('div');
-          grid.className = 'edit-item-grid';
-
-          var titleInput = document.createElement('input');
-          titleInput.className = 'input';
-          titleInput.type = 'text';
-          titleInput.placeholder = 'Tiêu đề';
-          titleInput.value = item.label || '';
-          titleInput.addEventListener('input', function () {
-            item.label = titleInput.value;
-            lblSpan.textContent = 'Hiện: ' + (item.label || 'Mục mới');
-            saveDraft();
-            renderAll();
-          });
-
-          var tagInput = document.createElement('input');
-          tagInput.className = 'input';
-          tagInput.type = 'text';
-          tagInput.placeholder = 'Nhãn ngắn (VD: Dự án)';
-          tagInput.value = item.tag || '';
-          tagInput.addEventListener('input', function () {
-            item.tag = tagInput.value;
-            saveDraft();
-            renderAll();
-          });
-
-          var subInput = document.createElement('input');
-          subInput.className = 'input full';
-          subInput.type = 'text';
-          subInput.placeholder = 'Mô tả ngắn';
-          subInput.value = item.subtitle || '';
-          subInput.addEventListener('input', function () {
-            item.subtitle = subInput.value;
-            saveDraft();
-            renderAll();
-          });
-
-          var urlInput = document.createElement('input');
-          urlInput.className = 'input full';
-          urlInput.type = 'text';
-          urlInput.placeholder = 'Đường dẫn (VD: https://... hoặc list-game.html)';
-          urlInput.value = item.url || '';
-          urlInput.addEventListener('input', function () {
-            item.url = urlInput.value;
-            saveDraft();
-            renderAll();
-          });
-
-          grid.appendChild(titleInput);
-          grid.appendChild(tagInput);
-          grid.appendChild(subInput);
-          grid.appendChild(urlInput);
-
-          card.appendChild(head);
-          card.appendChild(grid);
-          list.appendChild(card);
-        });
-      }
-
-      function openEditor(tabKey) {
-        populateInfoFields();
-        renderLinksEditor();
-        renderFeaturedEditor();
-        switchTab(tabKey || 'info');
-        if (typeof dialog.showModal === 'function') {
-          dialog.showModal();
-        } else {
-          dialog.setAttribute('open', '');
-        }
-        document.getElementById('btn-close-editor').focus();
-      }
-
-      function closeEditor() {
-        if (typeof dialog.close === 'function') {
-          dialog.close();
-        } else {
-          dialog.removeAttribute('open');
-        }
-      }
-
-      document.getElementById('btn-open-editor').addEventListener('click', function () { openEditor('info'); });
-      document.getElementById('btn-close-editor').addEventListener('click', closeEditor);
-      dialog.addEventListener('click', function (e) {
-        if (e.target === dialog) closeEditor();
-      });
-
-      document.getElementById('btn-add-link').addEventListener('click', function () {
-        if (!Array.isArray(state.links)) state.links = [];
-        state.links.push({
-          id: 'link-' + Date.now(),
-          platform: 'auto',
-          label: 'Liên kết mới',
-          subtitle: '',
-          url: '',
-          enabled: true
-        });
-        saveDraft();
-        renderLinksEditor();
-        renderAll();
-      });
-
-      document.getElementById('btn-add-featured').addEventListener('click', function () {
-        if (!Array.isArray(state.featured)) state.featured = [];
-        state.featured.push({
-          id: 'feat-' + Date.now(),
-          label: 'Mục mới',
-          subtitle: '',
-          url: '',
-          tag: '',
-          enabled: true
-        });
-        saveDraft();
-        renderFeaturedEditor();
-        renderAll();
-      });
-
-      document.getElementById('btn-reset-default').addEventListener('click', function () {
-        clearDraft();
-        populateInfoFields();
-        renderLinksEditor();
-        renderFeaturedEditor();
-        showToast('Đã khôi phục thông tin mặc định!');
-      });
-
-      document.getElementById('btn-copy-json').addEventListener('click', function () {
-        copyText(JSON.stringify(state, null, 2), 'Đã sao chép JSON cấu hình!');
-      });
-
-      document.getElementById('btn-download-html').addEventListener('click', downloadUpdatedHtml);
-      document.getElementById('btn-banner-export').addEventListener('click', downloadUpdatedHtml);
-
-      // Initial render
       syncThemeButton();
-      updateDraftBanner();
-      renderAll();
-
-      // Open editor automatically if URL contains ?edit
-      if (/[?&]edit(?:=|$|&)/i.test(window.location.search)) {
-        openEditor('links');
-      }
+      render();
     })();
   </script>
 </body>
